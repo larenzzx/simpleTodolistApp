@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Todo List App</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>✨ Todo List</h1>
+        <p>Stay organized and productive</p>
+      </div>
+
+      <form id="myForm" class="input-section">
+        <input
+          type="text"
+          class="task-input"
+          placeholder="What needs to be done?"
+          id="taskInput"
+        />
+        <button class="add-btn" id="addBtn">Add</button>
+      </form>
+
+      <div class="filter-section">
+        <button id="all" class="filter-btn">All</button>
+
+        <button id="actived" class="filter-btn">Active</button>
+
+        <button id="completed" class="filter-btn">Completed</button>
+      </div>
+      <p id="message" class="message"></p>
+
+      <div class="todo-list" id="todoList">
+        <!-- Sample todo items for styling preview -->
+        <!-- <div class="todo-item">
+          <div class="todo-checkbox"></div>
+          <span class="todo-text">Learn JavaScript fundamentals</span>
+          <div class="todo-actions">
+            <button class="action-btn edit-btn" title="Edit">✏️</button>
+            <button class="action-btn delete-btn" title="Delete">🗑️</button>
+          </div>
+        </div>
+
+        <div class="todo-item completed">
+          <div class="todo-checkbox checked"></div>
+          <span class="todo-text">Set up development environment</span>
+          <div class="todo-actions">
+            <button class="action-btn edit-btn" title="Edit">✏️</button>
+            <button class="action-btn delete-btn" title="Delete">🗑️</button>
+          </div>
+        </div>
+      </div> -->
+
+      <div class="stats">
+        <span id="itemCount"></span>
+        <button class="clear-completed" id="clearCompleted">
+          Clear completed
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
